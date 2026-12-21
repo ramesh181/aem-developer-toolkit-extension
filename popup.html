@@ -1,0 +1,51 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>AEM Developer Toolkit</title>
+    <link rel="stylesheet" href="src/styles.css">
+</head>
+
+<body class="popup">
+    <header>
+        <div class="brand-mark">A</div>
+        <div class="brand">
+            <h1>AEM Developer Toolkit</h1>
+            <p>Console launcher · discovery report</p>
+        </div><button id="settings" class="icon-button" title="Settings">⚙</button>
+    </header>
+    <section class="instance">
+        <label for="instanceSelect">ACTIVE INSTANCE</label>
+        <div class="instance-row">
+            <select id="instanceSelect"></select>
+            <button id="addInstance" class="small-button">＋</button>
+        </div>
+        <div id="instanceMeta" class="muted"></div>
+    </section>
+    <div class="toolbar">
+        <input id="search" type="search" placeholder="Search consoles…">
+        <button id="refresh" class="primary">↻ Discover</button>
+    </div>
+    <div class="filter-row">
+        <label>
+            <input id="favoritesOnly" type="checkbox"> Favorites only</label>
+        <button id="showReport" class="text-button">Discovery report</button>
+    </div>
+    <nav id="categories" class="chips"></nav>
+    <main id="consoleList">
+        <div class="empty">Add an AEM instance to begin.</div>
+    </main>
+    <section id="reportPanel" class="report-panel" hidden><strong>Discovery report</strong>
+        <p id="report">No discovery report yet.</p><small>Reachability is not a guarantee of console functionality or authorization.</small>
+    </section>
+    <footer>
+        <span id="status">Ready</span>
+        <span><a href="options.html" target="_blank">Manage instances</a></span>
+    </footer>
+    <script src="src/discovery.js"></script>
+    <script src="src/popup.js"></script>
+</body>
+
+</html>

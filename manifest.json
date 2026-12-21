@@ -1,0 +1,32 @@
+
+{
+  "manifest_version": 3,
+  "name": "AEM Developer Toolkit",
+  "version": "1.0.0",
+  "description": "A standalone AEM console launcher and best-effort discovery helper for Adobe Experience Manager.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "AEM Developer Toolkit",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    }
+  },
+  "options_page": "options.html",
+  "permissions": [
+    "storage"
+  ],
+  "optional_host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

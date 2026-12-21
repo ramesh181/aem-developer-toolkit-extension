@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>AEM Toolkit Settings</title>
+    <link rel="stylesheet" href="src/styles.css">
+</head>
+
+<body class="options">
+    <header>
+        <div class="brand-mark">A</div>
+        <div class="brand">
+            <h1>Settings</h1>
+            <p>Manage AEM environments and discovery backend</p>
+        </div>
+    </header>
+    <section class="panel">
+        <h2>Add AEM instance</h2>
+        <form id="instanceForm"><label>Display name<input id="name" required placeholder="Development Author"></label><label>Base URL<input id="url" type="url" required placeholder="https://author.example.com"></label><label>Environment type<select id="type">
+                    <option>Author</option>
+                    <option>Publish</option>
+                    <option>Dispatcher</option>
+                </select></label><button class="primary">Save instance</button></form>
+    </section>
+    <section class="panel">
+        <h2>Configured instances</h2>
+        <div id="instances"></div>
+    </section>
+    <script src="src/options.js"></script>
+</body>
+
+</html>

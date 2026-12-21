@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — AEM Developer Toolkit</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0f766e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 36px 40px;
+    }
+    h1 { margin: 0 0 6px; font-size: 28px; line-height: 1.25; }
+    .meta { margin: 0 0 28px; color: var(--muted); font-size: 14px; }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 18px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p, li { color: #1e293b; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    code {
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+    @media (max-width: 600px) {
+      main { padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta"><strong>AEM Developer Toolkit</strong> (Chrome Extension) &middot; Effective Date: December 21, 2026</p>
+
+    <h2>1. Overview</h2>
+    <p>
+      AEM Developer Toolkit is a standalone browser extension that helps Adobe Experience Manager (AEM)
+      developers organize their own AEM environments, run on-demand best-effort console discovery, and
+      quickly launch AEM consoles from the browser popup. The extension operates entirely within your
+      browser and does not operate a developer backend, collect personal data, or track your browsing activity.
+    </p>
+
+    <h2>2. Data Stored Locally</h2>
+    <p>
+      All configuration and discovery data is stored locally in your browser using
+      <code>chrome.storage.local</code> and never leaves your device:
+    </p>
+    <ul>
+      <li><strong>Configured AEM instances:</strong> Display name, origin URL (e.g., <code>https://author.example.com</code>), and environment type (Author, Publish, or Dispatcher) that you manually add in Settings.</li>
+      <li><strong>Preferences:</strong> Your currently selected active instance and favorited console paths.</li>
+      <li><strong>Cached discovery results:</strong> Console catalogs and reachability summary reports generated when you click <em>Discover</em>.</li>
+    </ul>
+    <p>
+      The extension does not collect, store, or transmit usernames, passwords, API keys, or browsing history.
+    </p>
+
+    <h2>3. Network Requests and Browser Session</h2>
+    <p>
+      When you click <em>Discover</em> for a configured AEM instance, your browser sends direct HTTP/HTTPS
+      <code>GET</code> requests to known AEM console paths and Granite navigation endpoints on that
+      user-configured origin only. Requests use your existing signed-in browser session so your AEM
+      instance can respond with accurate reachability status. Responses are parsed locally in memory
+      to extract console links and HTTP status codes; raw page content and session cookies are never
+      stored or transmitted to any third party.
+    </p>
+
+    <h2>4. Permissions Used</h2>
+    <ul>
+      <li><strong><code>storage</code>:</strong> Saves your configured AEM instances, favorites, and cached discovery reports locally in your browser.</li>
+      <li><strong>Optional host permissions (<code>http://*/*</code>, <code>https://*/*</code>):</strong> No broad site access is granted upon installation. When you add an AEM instance in Settings, the extension requests access solely for that specific origin (<code>&lt;origin&gt;/*</code>) so it can check console reachability on your own AEM servers when you trigger discovery.</li>
+    </ul>
+
+    <h2>5. Data Sharing, Analytics, and Third Parties</h2>
+    <p>
+      AEM Developer Toolkit does not use remote code, third-party analytics, advertising SDKs, or
+      external tracking services. No user data is sold, rented, or shared with the developer or any
+      third party. Any handling of browser data strictly adheres to the Chrome Web Store User Data Policy,
+      including the Limited Use requirements.
+    </p>
+
+    <h2>6. Data Retention and Deletion</h2>
+    <p>
+      Because all data resides locally in your browser, you have full control over it at any time:
+    </p>
+    <ul>
+      <li>Remove individual AEM instances on the extension's <strong>Settings</strong> page.</li>
+      <li>Revoke site access for any origin via Chrome's extension settings (<code>chrome://extensions</code>).</li>
+      <li>Uninstall the extension to permanently delete all locally stored extension data.</li>
+    </ul>
+
+    <h2>7. Independence Notice</h2>
+    <p>
+      AEM Developer Toolkit is an independent developer utility and is not affiliated with, endorsed by,
+      or sponsored by Adobe Inc. Adobe and Adobe Experience Manager are trademarks of Adobe Inc.
+    </p>
+
+    <h2>8. Changes to This Policy</h2>
+    <p>
+      If this Privacy Policy is updated in future versions of the extension, the revised policy will be
+      posted at this URL with an updated effective date.
+    </p>
+
+    <h2>9. Contact</h2>
+    <p>
+      If you have questions or requests regarding this Privacy Policy, please contact:
+      <a href="mailto:[rr248884@gmail.com]">[rr248884@gmail.com]</a>.
+    </p>
+
+    <footer>
+      &copy; 2026 AEM Developer Toolkit
+    </footer>
+  </main>
+</body>
+</html>
